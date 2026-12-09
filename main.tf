@@ -47,6 +47,13 @@ resource "azurerm_subnet" "subnet_resource2" {
   address_prefixes     = ["172.16.2.0/24"]
 }
 
+resource "azurerm_subnet" "subnet_resource3" {
+  name                 = "Platform_RG2_subnet3"
+  resource_group_name  = azurerm_resource_group.rg_resource.name
+  virtual_network_name = azurerm_virtual_network.vnet_resource.name
+  address_prefixes     = ["172.16.3.0/24"]
+}
+
 module "vm_module1" {
   source              = "./modules/vm"
   name                = "${var.prefix}-vm1"
