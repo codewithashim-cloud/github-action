@@ -1,0 +1,20 @@
+stages:
+  - build
+  - validate
+  - plan
+
+
+build:
+  stage: build
+  script:
+    - echo "Building the project..."
+ 
+validate:
+  stage: validate 
+  script:
+    - echo "Validating the project..."
+
+plan:
+  stage: plan
+  script:
+    - echo "Planning the project..."
