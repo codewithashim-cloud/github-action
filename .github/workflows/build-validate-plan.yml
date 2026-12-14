@@ -1,0 +1,27 @@
+name: Build, validate, and plan
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build the project
+        run: echo "Building the project..."
+
+  validate:
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Validate the project
+        run: echo "Validating the project..."
+
+  plan:
+    runs-on: ubuntu-latest
+    needs: validate
+    steps:
+      - name: Plan the project
+        run: echo "Planning the project..."
