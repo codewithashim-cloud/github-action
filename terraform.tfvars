@@ -2,4 +2,4 @@
 # rg_name = "testRG"
 
 location = "East US"
-vm_size = "Standard_D4als_v6"
+vm_size  = "Standard_D4als_v6"

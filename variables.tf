@@ -25,7 +25,7 @@ variable "prefix" {
 variable "tags" {
   type        = map(string)
   description = "A map of tags to assign to the resource group"
-  default     = {environment = "dev", platform_course = "devenv", owner = "sreehari"}
+  default     = { environment = "dev", platform_course = "devenv", owner = "sreehari" }
 }
 
 variable "vm_size" {

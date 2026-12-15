@@ -7,7 +7,7 @@ terraform {
       version = "=5.0.0"
     }
   }
-  
+
 }
 
 # Configure the Microsoft Azure Provider

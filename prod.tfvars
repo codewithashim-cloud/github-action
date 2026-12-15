@@ -3,4 +3,4 @@
 # }
 
 location = "East US"
-vm_size = "Standard_D4als_v7"
+vm_size  = "Standard_D4als_v7"

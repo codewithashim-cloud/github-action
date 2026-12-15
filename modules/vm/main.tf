@@ -11,11 +11,11 @@ resource "azurerm_network_interface" "platform_nic1" {
 }
 
 resource "azurerm_virtual_machine" "vm1" {
-  name                  = var.name
-  location              = var.location
-  resource_group_name   = var.resource_group_name
-  network_interface_ids = [azurerm_network_interface.platform_nic1.id]
-  vm_size               = var.vm_size
+  name                          = var.name
+  location                      = var.location
+  resource_group_name           = var.resource_group_name
+  network_interface_ids         = [azurerm_network_interface.platform_nic1.id]
+  vm_size                       = var.vm_size
   delete_os_disk_on_termination = true
 
   # Uncomment this line to delete the OS disk automatically when deleting the VM
