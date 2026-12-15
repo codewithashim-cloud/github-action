@@ -44,4 +44,5 @@ variable "admin_password" {
   type        = string
   description = "Admin password for the virtual machine"
   sensitive   = true
+  default     = "Test@1234"
 }
